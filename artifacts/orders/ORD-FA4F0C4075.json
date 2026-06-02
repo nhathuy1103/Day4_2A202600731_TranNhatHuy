@@ -1,0 +1,36 @@
+{
+  "order_id": "ORD-FA4F0C4075",
+  "created_at": "2026-06-01",
+  "status": "confirmed",
+  "customer": {
+    "name": "Lê Minh Hô",
+    "phone": "0938275231",
+    "email": "minhho@gmail.com",
+    "shipping_address": "26/211 minh khai, 10"
+  },
+  "items": [
+    {
+      "product_id": "LT-003",
+      "sku": "DEL-INS14-7440",
+      "name": "Dell Inspiron 14",
+      "category": "laptop",
+      "quantity": 10,
+      "unit_price": 14500000,
+      "line_total": 145000000
+    }
+  ],
+  "pricing": {
+    "currency": "VND",
+    "subtotal": 145000000,
+    "discount_rate": 0.1,
+    "discount_amount": 14500000,
+    "final_total": 130500000
+  },
+  "discount": {
+    "campaign_code": "FLASH-10",
+    "customer_tier": "standard"
+  },
+  "notes": "",
+  "save_path": "artifacts/orders/ORD-FA4F0C4075.json",
+  "source": "llm-order-agent"
+}
